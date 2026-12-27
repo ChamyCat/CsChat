@@ -16,10 +16,8 @@
 - Send a Preview of your Items in Chat
 - Broadcast Messages
 - Anti Spam, Swearing, Slurs, etc..
-- Enable or Disable Featurs of your choice
-- Custom Death Messages
+- Enable or Disable Features of your choice
 - Emojis
-- Auto Responses to specific Words
 - Hover Stats over a Player
 - Mentioning System
 - All Messages are Logged in a Text Document
